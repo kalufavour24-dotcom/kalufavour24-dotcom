@@ -12,11 +12,20 @@ ABOUT ME
 I hold a Higher National Diploma (HND) in Statistics from Abia State polytechnic, Aba.
 My professional background has exposed me to financial records, customer information, reporting, documentation and operational processes.
 I am transitioning into Data Analytics by combining my statistical Knowledge and professional experience with modern analytical tools
+
 TECHNICAL SkILLS
+
 Microsoft Excel
+
 SQL Server
+
 Data cleaning Cleaning and transformation
+
 Data Visualization
+
 Statistical analysis
+
 Data Reporting
+
 DAX Fundamentals
+
