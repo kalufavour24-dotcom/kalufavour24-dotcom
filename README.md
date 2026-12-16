@@ -52,7 +52,7 @@ Evaluated Customer activity across locations
 
 EDUCATION 
 
-higher National Diploma HND) in Statistics 
+Higher National Diploma (HND) in Statistics 
 
 Abia State Polytechnic, Aba / 2012-2014
 
