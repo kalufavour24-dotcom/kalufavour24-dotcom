@@ -31,24 +31,36 @@ Data Reporting
 
 MY PROJECTS
 1. Healthcare Analytics -Power BI
+
 Analyzed patient records and hospital admissios.
+
 Examined medical conditions and patient damographics.
+
 Analyzed hospital billing and average length of stay.
+
 Developed interactive dashboards.
+
 2. Microfinance Bank Analysis - SQL
+
 Analyzed customer, loan and deposit records
+
 Investigated loan repayment Performance
+
 Examined Defaulted loans and outstanding balances
+
 Evaluated Customer activity across locations
 
 EDUCATION 
 higher National Diploma HND) in Statistics 
+
 Abia State Polytechnic, Aba / 2012-2014
 
 National Diploma(ND) in Statistics
+
 Abia State Polytechnic, Aba/ 2009-2011
 
 PROFESSIONAL EXPERIENCE
+
 Customer Relations Officer-Grooming Microfinance Bank
 
 Tax liaison Officer - Internal Revenue Board, Abia State
@@ -58,11 +70,14 @@ Marketing Support Executive - Heritage Bank PLC.
 Data Support Assistant (NYSC) - Bureau of Statistics, Niger State.
 
 TRAINING
+
 RAD5 -Data Analytic Skill
 
 CAREER OBJECTIVE
+
 To apply my statistical knowledge and analytical skills to solve business problems, generate meaningful insights and support data -driven decisions
 
 CONTACT
+
 Email: kalufavour24@gmail.com
 
