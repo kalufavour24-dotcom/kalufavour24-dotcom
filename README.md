@@ -9,9 +9,11 @@ I am continuously developing my technical skills through practical projects invo
 
 ABOUT ME
 
-I hold a Higher National Diploma (HND) in Statistics from Abia State polytechnic, Aba.
-My professional background has exposed me to financial records, customer information, reporting, documentation and operational processes.
-I am transitioning into Data Analytics by combining my statistical Knowledge and professional experience with modern analytical tools
+HND in Statistics from Abia State polytechnic, Aba
+Interested in Data Analytics and Business Inteligence.
+Developing practical skills in SQL, Power BI and Microsoft Excel.
+Experienced in financial documentation, customer records and data support.
+Passionate about continuous learning and professional development.
 
 TECHNICAL SkILLS
 
@@ -27,5 +29,40 @@ Statistical analysis
 
 Data Reporting
 
-DAX Fundamentals
+MY PROJECTS
+1. Healthcare Analytics -Power BI
+Analyzed patient records and hospital admissios.
+Examined medical conditions and patient damographics.
+Analyzed hospital billing and average length of stay.
+Developed interactive dashboards.
+2. Microfinance Bank Analysis - SQL
+Analyzed customer, loan and deposit records
+Investigated loan repayment Performance
+Examined Defaulted loans and outstanding balances
+Evaluated Customer activity across locations
+
+EDUCATION 
+higher National Diploma HND) in Statistics 
+Abia State Polytechnic, Aba / 2012-2014
+
+National Diploma(ND) in Statistics
+Abia State Polytechnic, Aba/ 2009-2011
+
+PROFESSIONAL EXPERIENCE
+Customer Relations Officer-Grooming Microfinance Bank
+
+Tax liaison Officer - Internal Revenue Board, Abia State
+
+Marketing Support Executive - Heritage Bank PLC.
+
+Data Support Assistant (NYSC) - Bureau of Statistics, Niger State.
+
+TRAINING
+RAD5 -Data Analytic Skill
+
+CAREER OBJECTIVE
+To apply my statistical knowledge and analytical skills to solve business problems, generate meaningful insights and support data -driven decisions
+
+CONTACT
+Email: kalufavour24@gmail.com
 
